@@ -18,7 +18,7 @@
 
 # João Vitor Oliveira
 
-**Desenvolvedor Web** · Front-end e Node.js · Freelancer
+**Desenvolvedor Web** · Full-stack · junior
 
 Sites institucionais e interfaces responsivas, com atenção à estrutura, à identidade visual e à experiência de uso.
 
@@ -37,7 +37,7 @@ Sites institucionais e interfaces responsivas, com atenção à estrutura, à id
 
 ## 👋 Sobre mim
 
-Sou desenvolvedor web em evolução, com nível intermediário, focado em construir sites e interfaces claros, responsivos e bem organizados.
+Sou desenvolvedor web junior em evolução, com nível intermediário, focado em construir sites e interfaces claros, responsivos e bem organizados.
 
 Já desenvolvi um site institucional real para um cliente, cuidando da estrutura das páginas, da identidade visual, da responsividade e dos ajustes finos de interface. Além do trabalho para clientes, mantenho projetos pessoais para praticar e aprofundar o que aprendo.
 
@@ -47,7 +47,7 @@ Estudo e trabalho de **1 a 3 horas por dia**, com constância e foco em evoluir 
 
 ## 🎯 Objetivos profissionais
 
-- Atuar profissionalmente como **desenvolvedor web freelancer**.
+- Atuar profissionalmente como **desenvolvedor web junior**.
 - Entregar sites institucionais e interfaces responsivas com acabamento profissional.
 - Evoluir continuamente em JavaScript e Node.js, construindo projetos cada vez mais completos.
 - Montar um portfólio sólido, atualizado a cada novo trabalho concluído.
@@ -230,31 +230,6 @@ Cursos, certificados e conquistas serão listados aqui conforme forem concluído
 
 ---
 
-## 📊 Estatísticas do GitHub
-
-<!--
-  ESTATÍSTICAS DO GITHUB (opcional)
-
-  Para exibir, é preciso o seu nome de usuário do GitHub.
-  Substitua SEU-USUARIO pelo seu usuário real nas duas linhas abaixo,
-  apague as linhas de abertura e de fechamento do comentário que
-  envolve este bloco e salve.
-
-  Exemplo de uso do serviço github-readme-stats:
-
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=transparent&hide_border=true" alt="Estatísticas do GitHub" width="48%">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=transparent&hide_border=true" alt="Linguagens mais usadas" width="48%">
-  </p>
-
-  Observação: esse serviço é de terceiros e pode ficar lento ou
-  indisponível em alguns momentos. Se a imagem falhar, basta remover o bloco.
-  Se preferir, deixe esta seção desativada até ter mais projetos públicos.
--->
-
-As estatísticas serão exibidas aqui conforme eu publicar mais projetos no GitHub.
-
----
 
 ## 📬 Contato
 
@@ -266,9 +241,9 @@ Disponível para projetos freelance de desenvolvimento web.
   │                                                             │
   │ Adicione uma linha por canal, usando apenas links REAIS:    │
   │                                                             │
-  │ - 📧 **E-mail:** [seuemail@exemplo.com](mailto:seuemail@exemplo.com)
+  │ - 📧 **E-mail:** [seuemail@exemplo.com](mailto:jvoliv2009@gmail.com)
   │ - 💼 **LinkedIn:** [linkedin.com/in/seu-perfil](https://linkedin.com/in/seu-perfil)
-  │ - 💬 **WhatsApp:** [Enviar mensagem](https://wa.me/55DDDNUMERO)
+  │ - 💬 **WhatsApp:** [Enviar mensagem](https://wa.me/55 35 99966823)
   │ - 🌐 **Portfólio:** [meusite.com](https://meusite.com)       │
   │                                                             │
   │ Depois de adicionar o primeiro canal, apague a linha        │
