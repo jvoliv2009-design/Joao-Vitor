@@ -150,17 +150,27 @@ Os projetos abaixo seguem sempre o mesmo padrão. Novos trabalhos são adicionad
 <!--
   ╔═════════════════════════════════════════════════════════════╗
   ║ ADICIONAR NOVOS PROJETOS AQUI                               ║
+  ║       ### Agenda profissional
+
+    Descrição curta do projeto em 1 ou 2 frases: o que é e para quem.
+    Uma agenda profissional com varias funcionalidades para ajudar os usuarios da melhor forma possivel.
+    É pensada exatamentre para voce que tem difuculdades com sua rotina.
+    Aplicativo em PWA
+    Poderá gerir seu tempo da melhor forma, voce vai ver!!!
+
+    [Ver projeto](agenda-profissional-ten.vercel.app)
+   
+      ---                                                       ║
   ║                                                             ║
-  ║ 1. Copie o MODELO DE PROJETO logo abaixo.                   ║
-  ║ 2. Cole-o ABAIXO desta caixa e ACIMA do projeto mais        ║
-  ║    recente (assim o mais novo aparece primeiro).            ║
-  ║ 3. Preencha os campos. Apague as linhas "Link" e "Imagem"   ║
-  ║    se ainda não houver (não deixe campos vazios).           ║
-  ║ 4. Termine o bloco com uma linha "---".                     ║
+  ║                                                             ║
+  ║                                                             ║
+  ║                                                             ║
+  ║                                                             ║
+  ║                                                             ║
   ║ 5. Não há limite de projetos: repita quantas vezes quiser.  ║
   ║    Quando houver muitos, mantenha em destaque apenas os     ║
   ║    melhores e mova os demais para uma seção "Outros         ║
-  ║    projetos" no final (veja GUIA.md).                       ║
+  ║                                                             ║
   ╚═════════════════════════════════════════════════════════════╝
 
   ──────────────── MODELO DE PROJETO (copie daqui) ────────────────
@@ -174,6 +184,8 @@ Os projetos abaixo seguem sempre o mesmo padrão. Novos trabalhos são adicionad
   poderá gerir seu tempo da melhor forma, voce vai ver!!!
 
    [Ver projeto](agenda-profissional-ten.vercel.app)
+   
+     ---
 
   <img src="CAMINHO-OU-LINK-DA-IMAGEM" alt="Descrição da imagem do projeto" width="600">
 
