@@ -216,7 +216,7 @@ Os projetos abaixo seguem sempre o mesmo padrão. Novos trabalhos são adicionad
   Aplicativo em PWA
   poderá gerir seu tempo da melhor forma, voce vai ver!!!
    
-     [Ver projeto](agenda-profissional-ten.vercel.app)
+     agenda-profissional-ten.vercel.app
 
 ### Site institucional para cliente
 
