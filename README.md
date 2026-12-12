@@ -210,13 +210,12 @@ Os projetos abaixo seguem sempre o mesmo padrão. Novos trabalhos são adicionad
 <!-- ↓↓↓ COLE NOVOS PROJETOS AQUI, ACIMA DO PROJETO MAIS RECENTE ↓↓↓ -->
  ### Agenda profissional
 
-  Descrição curta do projeto em 1 ou 2 frases: o que é e para quem.
-  Uma agenda profissional com varias funcionalidades para ajudar os usuarios da melhor forma possivel.
-  É pensada exatamentre para voce que tem difuculdades com sua rotina.
-  Aplicativo em PWA
-  poderá gerir seu tempo da melhor forma, voce vai ver!!!
-   
-     agenda-profissional-ten.vercel.app
+ - Descrição curta do projeto em 1 ou 2 frases: o que é e para quem.
+ - Uma agenda profissional com varias funcionalidades para ajudar os usuarios da melhor forma possivel.
+   - É pensada exatamentre para voce que tem difuculdades com sua rotina.
+   - Aplicativo em PWA
+   - poderá gerir seu tempo da melhor forma, voce vai ver!!!
+ -agenda-profissional-ten.vercel.app
 
 ### Site institucional para cliente
 
@@ -229,8 +228,7 @@ Site institucional desenvolvido para um cliente real, com foco em apresentação
   - Design responsivo (celular, tablet e computador)
   - Ajustes de interface para navegação clara
 - **Minha contribuição:** desenvolvimento completo do site, da estrutura à identidade visual, responsividade e refinamento de interface.
-
-  - abc-by-english.com.br
+  - abc-by-english.com.br 
 ---
 - 💰 Finanças — gestão financeira pessoal, com login real e dados salvos em banco PostgreSQL.
 - Receitas, despesas, categorias editáveis, busca, orçamento por categoria e lançamentos recorrentes.
