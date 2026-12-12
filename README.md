@@ -230,6 +230,7 @@ Site institucional desenvolvido para um cliente real, com foco em apresentação
   - Ajustes de interface para navegação clara
 - **Minha contribuição:** desenvolvimento completo do site, da estrutura à identidade visual, responsividade e refinamento de interface.
 
+  - abc-by-english.com.br
 ---
 
 <!-- ↑↑↑ PROJETOS ACIMA · NOVOS PROJETOS ENTRAM NO TOPO DESTA LISTA ↑↑↑ -->
