@@ -232,6 +232,12 @@ Site institucional desenvolvido para um cliente real, com foco em apresentação
 
   - abc-by-english.com.br
 ---
+- 💰 Finanças — gestão financeira pessoal, com login real e dados salvos em banco PostgreSQL.
+- Receitas, despesas, categorias editáveis, busca, orçamento por categoria e lançamentos recorrentes.
+  - Dashboard com gráficos, controle mensal, relatórios com filtros e exportação em CSV.
+  - Valores em centavos (BRL), segurança com RLS no Supabase e interface responsiva, mobile-first.
+  - Feito com React, TypeScript, Vite, Tailwind CSS, Supabase e Recharts.
+  - https://controle-financeiro-coral-delta.vercel.app/ 
 
 <!-- ↑↑↑ PROJETOS ACIMA · NOVOS PROJETOS ENTRAM NO TOPO DESTA LISTA ↑↑↑ -->
 
